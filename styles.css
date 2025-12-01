@@ -1,0 +1,18 @@
+h1 {
+    text-align: center;
+}
+
+input[type="text"] {
+    width: 200px;
+    height: 40px;
+    font-size: 20px;
+    text-align: right;
+    margin-bottom: 10px;
+}
+
+input[type="button"] {
+    width: 50px;
+    height: 40px;
+    font-size: 18px;
+    margin: 4px;
+}
