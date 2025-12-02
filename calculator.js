@@ -14,11 +14,12 @@ function removeFromInput() {
 }
 function calculate() {
     try {
-        var result = eval(input_num);
+        // Use the Function constructor
+        var result = new Function('return ' + input_num)();
         output_num.value = result.toString();
         input_num = result.toString();
     }
-    catch (e) {
+    catch (error) {
         output_num.value = "Error";
         input_num = "";
     }

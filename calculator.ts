@@ -18,11 +18,11 @@ function removeFromInput(): void {
 
 function calculate(): void {
     try {
-        // Use the Function constructor instead of eval
+        // Use the Function constructor
         let result = new Function('return ' + input_num)();
         output_num.value = result.toString();
         input_num = result.toString();
-    } catch (e) {
+    } catch (error) {
         output_num.value = "Error";
         input_num = "";
     }
